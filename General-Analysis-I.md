@@ -31,6 +31,7 @@ As part of their deal with Atari, General Computer Corporation wouldn't sell una
 
 The company accepted the game, but made some strategic changes to meet the market demand.They kept the ghost graphics the same, changing the name of Clyde (the orange ghost) to Sue, and took advantage of the new maze designs. As for as Otto, he was simply too different than Pac-Man to be considered a sequel, especially with the hero having a set of legs, so they lopped them off and replaced the limbs with a bow, added eyelashes  and a beauty mark, making Otto into a lady, a Ms. Pac-Man.
 
-The only problem was, Midway never bothered to get Namco's permission.
+![](http://s21.postimg.org/k7a5vf7wn/Pac_Otto_man.jpg)
 
+The only problem was, Midway never bothered to get Namco's permission.
 
