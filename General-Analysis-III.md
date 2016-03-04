@@ -32,22 +32,22 @@ There are several new extended mazes that repeat in patterns, and eventually the
 
 Opcode Games, developer of new titles for the Colecovision system, has developed a homebrew cartridge that includes versions of the original Pac-Man, Ms. Pac-Man, and Pac-Man Plus, with the aim of making them as faithful to the original arcade versions as they can possibly be. Despite limitation on the display resolution permitted by a television set, these conversions are considered to be quite accurate and well made.
 
-*Commodore 64
+* Commodore 64
 
 Developed by Atarisoft in 1984. Pinky is colored purple instead of pink. Later re-released by Thunder Mountain.
 
-*Commodore VIC-20
+* Commodore VIC-20
 Developed by Atarisoft in 1984. Unlike Pac-Man for the VIC-20, the mazes are much more faithful to the arcade version, despite the low resolution.
 
-*Game Boy
+* Game Boy
 
 Developed by Namco in 1993. You can choose between two views when you play, a full sized view that scrolls, and a half sized view that fits the whole screen. All of the ghosts are the same color, and therefore indistinguishable by sight alone.
 
-*Game Boy Color
+* Game Boy Color
 
 Developed by Namco in 1999. This is a color-corrected version of the original Game Boy conversion. Other than the addition of color, the gameplay is identical to the regular Game Boy's. You have an option to see the full maze, or a scrolling version.
 
-*NES
+* NES
 
 Developed by Namco in 1993. This version's choices of colors for the mazes are not completely faithful to the arcade. As with the original Pac-Man NES conversion, the maze sizes are reduced to fit the screen, so there are less pellets to eat.
 There are many differences from the arcade version. The fruit counter continues to show bananas for the levels past 6, unlike the arcade which just stops. This is the hardest version of the game (even on arcade mode).
