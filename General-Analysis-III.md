@@ -2,6 +2,8 @@
 Once Namco found out about the unauthorized Pac-Man sequels, Midway was forced to turn over the rights to all of them, including Ms. Pac-Man, and lost their licensed to the entire franchise.
 Due to the game's monumental popularity, Namco kept Ms. Pac-Man going, adding her to their official library of games and continue to release versions of the game today for both consoles and as video arcade cabinets.
 
+![](http://s10.postimg.org/xy3m0t6ux/namco_logo.png)        ![](http://s16.postimg.org/bxmrd1xb9/693685.jpg)
+
 #Versions
  
 
