@@ -5,7 +5,7 @@ Due to the game's monumental popularity, Namco kept Ms. Pac-Man going, adding he
 #Versions
  
 
-*Apple II 
+* Apple II 
 
 Developed by Atarisoft in 1983. As you can see in the screenshot shown left, Sue is colored as green instead of orange.
 
