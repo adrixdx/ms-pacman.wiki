@@ -8,14 +8,17 @@ There are three cut scenes between levels in the game that show Ms Pac-Man and P
 
 Both Ms. Pac-Man and Pac-Man are being chased by ghosts and they are running form them. Pinky is chasing Ms. Pac-Man and they enter the screen from the right side, while Pac-Man is being chased by Inky and they go in through the left side. They meet at the middle of the screen and turn upwards as the ghosts collide and disappear. Once they are at the top of the screen a heart appears above them.
 
-![](http://s23.postimg.org/3xuvr3gmz/image.png)    ![](http://http://s16.postimg.org/4pbere2ad/IIb.png)
+![](http://s13.postimg.org/6npnkw46v/image.png)
+![](http://s9.postimg.org/r86795u1r/image.png)
 
 
 ##Act II - The chase:
 
 Ms. Pac-Man and Pac-Man are playing and chasing each other down taking turns in who is running from one another. After three turns they start running at faster speed for two turns more.
 
-![](http://s16.postimg.org/4pbere2ad/IIb.png)    ![](http://s7.postimg.org/gf2jy5d6z/image.png)
+![](http://s28.postimg.org/tattj507h/IIb.png)
+![](http://s27.postimg.org/jqmm2h9mb/image.png)
+
 
 ##Act III - Junior:
 
@@ -23,4 +26,5 @@ The main couple are shown awaiting the arrival of a stork that is flying around 
 
 In the later game named Jr. Pac-Man this scene is shown as the introduction scene.
 
-![](http://s15.postimg.org/5uhon9vmj/IIIb.png/)    ![](http://s23.postimg.org/5imq2tr0b/III.png)
+![](http://s10.postimg.org/kql6hge7d/IIIb.png)
+![](http://s11.postimg.org/vs0cudbpf/III.png)
