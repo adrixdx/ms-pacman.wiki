@@ -4,4 +4,4 @@ Immediately after it's release, Ms. Pac-Man was an incredible success. Not only 
 
 After the runaway success of Ms. Pac-Man, Midway continued to churn out more unauthorized sequels, including Baby Pac-Man, Pac-Man Plus, and the video game pinball hybrid Jr. Pac-Man, none of which ever reached the popularity of their namesake.
 
-![](http://www.rotheblog.com/images/arcade/artwork/jrpac_sideart_sticker.jpg)   ![](http://s24.postimg.org/cjcnc0sx1/2371237_genesis_mspacman.jpg)               ![](http://s23.postimg.org/ar1pu552z/baixa.jpg)
+![](http://s23.postimg.org/qxjw701gb/jrpac_sideart_sticker.jpg)  ![](http://s24.postimg.org/cjcnc0sx1/2371237_genesis_mspacman.jpg)               ![](http://s23.postimg.org/ar1pu552z/baixa.jpg)
