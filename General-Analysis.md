@@ -15,13 +15,15 @@ As arcade games exploded in popularity there were lots of unscrupulous business 
 
 One of those companies, General Computer Corporation started making a business selling mod-kits for arcades.  The kits were add-ons to existing arcade boards, improve the existing game, but allowing the arcade to showcase it as a new title without having to go though the expense of purchasing an all-new game.
 This was decisive for Atari, who sued General Computer Corporation by an unauthorized mod, Missile Command which changed colors, included a special new enemy and increased the difficulty of the game. But later, Atari hired the company to develop original games. However, GCC had a saved mod kit called Crazy Otto.
+![](http://s.emuparadise.org/MAME/snap/suprmatkd.png)                                      ![](http://mirrors.arcadecontrols.com/BrazeTechnologies/arcade/mcm/sma-1.png)
 
-![](http://www.gameinformer.com/cfs-filesystemfile.ashx/__key/CommunityServer-Components-ImageFileViewer/CommunityServer-Blogs-Components-WeblogFiles-00-00-00-00-06/5732.610.jpg_2D00_610x0.jpg)
 
 #Crazy Otto The Game
 Crazy Otto was a mod of Pac-Man that gave the power balls hero a pair of legs, added ears and feet to the Ghosts and featured four different mazes, two of which contained multiple warp tunnels.  
 
 As part of their deal with Atari, General Computer Corporation wouldn't sell unauthorized mod-kits, so they showed Crazy Otto to Midway as a potential sequel to Pac-Man. Since Midway had the license, GCC figured that was enough to make the mod "official".
+
+![](http://www.gameinformer.com/cfs-filesystemfile.ashx/__key/CommunityServer-Components-ImageFileViewer/CommunityServer-Blogs-Components-WeblogFiles-00-00-00-00-06/5732.610.jpg_2D00_610x0.jpg)
 
 The company accepted the game, but made some strategic changes to meet the market demand.They kept the ghost graphics the same, changing the name of Clyde (the orange ghost) to Sue, and took advantage of the new maze designs. As for as Otto, he was simply too different than Pac-Man to be considered a sequel, especially with the hero having a set of legs, so they lopped them off and replaced the limbs with a bow, added eyelashes  and a beauty mark, making Otto into a lady, a Ms. Pac-Man.
 
@@ -86,5 +88,4 @@ Developed by Namco in 1999. This is a color-corrected version of the original Ga
 
 Developed by Namco in 1993. This version's choices of colors for the mazes are not completely faithful to the arcade. As with the original Pac-Man NES conversion, the maze sizes are reduced to fit the screen, so there are less pellets to eat.
 There are many differences from the arcade version. The fruit counter continues to show bananas for the levels past 6, unlike the arcade which just stops. This is the hardest version of the game (even on arcade mode).
-
 
