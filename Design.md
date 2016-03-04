@@ -1,6 +1,6 @@
 #Narrative structure:
 
-                                               Act I --> Act II --> Act III
+                                  Act I --> Act II --> Act III
 
 There are three cut scenes between levels in the game that show Ms Pac-Man and Pac-Man meeting up, falling in love and their son Jr. Pac-Man. These scenes display different mazes in the game after they are shown. Their meetings give a break to the players from the action and let the audience take a look at the main characters' lives.
 
