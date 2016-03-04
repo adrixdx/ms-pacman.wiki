@@ -25,6 +25,11 @@ The company accepted the game, but made some strategic changes to meet the marke
 
 The only problem was, Midway never bothered to get Namco's permission.
 
+#Ms. Pac-Man: The first female video game protagonist
+
+Immediately after it's release, Ms. Pac-Man was an incredible success. Not only did it have everything that fans loved about Pac-Man, but it was also the first female playable character in an arcade game, which drew an even greater audience. Both women and men enjoyed playing Ms. Pac-Man, and soon she became as iconic as Pac-Man himself.
+
+After the runaway success of Ms. Pac-Man, Midway continued to churn out more unauthorized sequels, including Baby Pac-Man, Pac-Man Plus, and the video game pinball hybrid Jr. Pac-Man, none of which ever reached the popularity of their namesake.
 
 
 
