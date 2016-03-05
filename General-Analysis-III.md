@@ -51,7 +51,7 @@ Opcode Games, developer of new titles for the Colecovision system, has developed
 
 Developed by Atarisoft in 1984. Pinky is colored purple instead of pink. Later re-released by Thunder Mountain.
 
-![](http://s27.postimg.org/dryvk5ck3/ms_pac_man_commodore_64.gif) ![](http://s13.postimg.org/g3picqv9z/79px_MPM_Thunder_Mountain_box.jpg)
+![](http://s27.postimg.org/dryvk5ck3/ms_pac_man_commodore_64.gif) ![](http://s9.postimg.org/c71xo0bl7/79px_MPM_Thunder_Mountain_box.jpg)
 
 * **Commodore VIC-20**
 
