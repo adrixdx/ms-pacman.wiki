@@ -39,6 +39,7 @@ There is a new intermission 4, called 'The bus stop', where Ms. Pac-Man picks up
 
 There are several new extended mazes that repeat in patterns, and eventually the ghosts stop blinking and you reach one final maze that continues forever, until you end your game.
 
+![](http://s12.postimg.org/lzixtf4cd/MPM_ALynx.png)  ![](http://s10.postimg.org/s8v3anlw9/120px_MPM_LYNX_box.jpg)
 
 * **Colecovision**
 
