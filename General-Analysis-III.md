@@ -57,9 +57,13 @@ Developed by Atarisoft in 1984. Pinky is colored purple instead of pink. Later r
 
 Developed by Atarisoft in 1984. Unlike Pac-Man for the VIC-20, the mazes are much more faithful to the arcade version, despite the low resolution.
 
+![](http://s29.postimg.org/bsiifdmuf/300px_MPM_VIC20.png)
+
 * **Game Boy**
 
 Developed by Namco in 1993. You can choose between two views when you play, a full sized view that scrolls, and a half sized view that fits the whole screen. All of the ghosts are the same color, and therefore indistinguishable by sight alone.
+
+![](http://s27.postimg.org/3p6rvkafn/MPM_GB.png)  ![](http://s11.postimg.org/eppxdkhqr/120px_MPM_GB_box.jpg)
 
 * **Game Boy Color**
 
