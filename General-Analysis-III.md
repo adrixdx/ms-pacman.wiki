@@ -17,6 +17,7 @@ Developed by Atarisoft in 1983. As you can see in the screenshot shown left, Sue
 
 Developed by Atari in 1982. This conversion is considered a substantial improvement over the conversion of the original Pac-Man for the Atari 2600. Four mazes are included without intermissions, and Inky is colored as green instead of blue. The mazes are not exact copies of the arcade originals, but contain many of the key elements (number of tunnels, color, etc.) Regardless of which maze you are on, only two rounds need to be completed in order to move on to the next maze.
 
+![](http://s14.postimg.org/kbm1fsdq9/atari_2600.png)   ![](http://s28.postimg.org/jgj87prgd/120px_MPM_2600_box.jpg)
 
 * **Atari 5200 and 400/800/XL/XE**
 
