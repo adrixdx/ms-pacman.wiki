@@ -2,22 +2,23 @@ Ms. Pacman's game has a total of 9 soundtracks, counting with sound effects and 
 
 **Soundtracks:**
 
--Start of game:
+-Start of game: It sounds at the start of the game.
 
--Extra MS. Pacman:
+-Extra MS. Pacman: Extra sound of ms. pcman.
 
--Eat fruit:
+-Eat fruit: Sound effect used when ms. pacman eat a fruit bonus.
 
--Eat ghost:
+-Eat ghost: Sound effect used when ms pacman eats a ghost. 
 
--Chomp:
+-Chomp: Sound effect typical of pacmans that sounds when they move around the map. 
 
--Intermission Act 1 - They Meet:
+-Death: Sound effect used when ms. pacman dies.
 
--Intermission Act 2 - The Chase:
+-Intermission Act 1 - They Meet: Song used in the sequence after the first level.
 
--Intermission Act 3 - Junior:
+-Intermission Act 2 - The Chase: Song used in the sequence after the second level.
 
--Ambient Arcade Recording:
+-Intermission Act 3 - Junior:Song used in the sequence after the third level.
+
 
 Here it is a web where you can download all the sounds: http://www.soundboard.com/sb/Ms_Pacman_Sound
