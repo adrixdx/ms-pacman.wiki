@@ -6,7 +6,15 @@ First of all, appear a black background where all the tiles and sprites are loca
 
 The walls of the map occupy half of a tile creating a wider lane to move the characters.
 
-The colours used in the map are vivid and very saturated colors, tipically used in the arcade games of the 80's. These colors change on which level are you. Also, there are two maps which have 2 colored versions each other.
+The colours used in the map are vivid and very saturated colors, tipically used in the arcade games of the 80's. These colors change on which level are you. Also, there are two maps which have 2 colored versions each other. To create the maze, the game uses aproximately just 15 different tiles for each map.
+
+The sprites used in the game, are very simple because the characters have a very basic animations. This is why the main character just have 3 sprites for the move and the enemies have 2 sprites. This sprites are rotated depending to where they are moving (in the case of ghosts just the eyes are rotated). Also they are 2 more sprites for scared ghosts, 2 for dead ghosts and 7 for bonuses.
+
+
+
+
+
+
 
 
 
