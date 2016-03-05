@@ -4,7 +4,7 @@ Ms. Pacman's game has a total of 9 soundtracks, counting with sound effects and 
 
 -Start of game: It sounds at the start of the game.
 
--Extra MS. Pacman: Extra sound of ms. pcman.
+-Extra MS. Pacman: Sound effect used when the player earned an extra life.
 
 -Eat fruit: Sound effect used when ms. pacman eat a fruit bonus.
 
