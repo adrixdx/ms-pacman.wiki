@@ -69,7 +69,11 @@ Developed by Namco in 1993. You can choose between two views when you play, a fu
 
 Developed by Namco in 1999. This is a color-corrected version of the original Game Boy conversion. Other than the addition of color, the gameplay is identical to the regular Game Boy's. You have an option to see the full maze, or a scrolling version.
 
+![](http://s17.postimg.org/loh3r3l6n/MPM_GBC.png)  ![](http://s14.postimg.org/ez0eta0e5/120px_MPM_GBC_box.jpg)
+
 * **NES**
 
 Developed by Namco in 1993. This version's choices of colors for the mazes are not completely faithful to the arcade. As with the original Pac-Man NES conversion, the maze sizes are reduced to fit the screen, so there are less pellets to eat.
 There are many differences from the arcade version. The fruit counter continues to show bananas for the levels past 6, unlike the arcade which just stops. This is the hardest version of the game (even on arcade mode).
+
+![](http://s12.postimg.org/vswgv8eyl/MPM_NES_Namco.png)  ![](http://s13.postimg.org/8jeib3phv/120px_MPM_NES_Namco_box.jpg)
