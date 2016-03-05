@@ -1,11 +1,11 @@
 #INTRODUCTION
 
-* Title: Ms. Pac-Man 
-* Developer: General Computer Corporation and Midway Games
-* Manufacturer (Original): Bally – Midway
-* Manufacturer (Today): Namco
-* Release Date: 1981
-* Genre: Coin- Op Video Arcade Game
+* **Title**: Ms. Pac-Man 
+* **Developer**: General Computer Corporation and Midway Games
+* **Manufacturer (Original)**: Bally – Midway
+* **Manufacturer (Today)**: Namco
+* **Release Date**: 1981
+* **Genre**: Coin- Op Video Arcade Game
 
 #Before Ms. Pac-man
 First, before talking about Ms Pac-Man we must know where and how it originated. 
