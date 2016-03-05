@@ -18,6 +18,8 @@ https://www.youtube.com/watch?v=Ke3qji6bDkI
 
 https://www.youtube.com/watch?v=_m9ezvWeZCo
 
+**Sound effects:**
+
 -Death: Sound effect used when ms. pacman dies.
 
 http://www.hark.com/clips/fjhndfxjwt-death-of-ms-pac-man
