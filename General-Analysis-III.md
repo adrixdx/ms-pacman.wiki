@@ -33,6 +33,7 @@ Developed by Atari in 1990. The mazes are stretched out to fill the screen due t
 ![](http://s30.postimg.org/tn76g3wwh/300px_MPM_A7800.png)   ![](http://s8.postimg.org/p440ze6c5/120px_MPM_7800_box.jpg)  
 
 * **Atari Lynx**
+
 The Lynx version also has some other features. For the extended mazes, there is a small turbo figure you can pick up (lightning symbol), under the ghost pen. This appears for a short period of time, and when you collect it, you speed up until you complete the maze or if you die on that maze you lose it.
 There is a new intermission 4, called 'The bus stop', where Ms. Pac-Man picks up the four ghosts, and drives off.
 
@@ -43,7 +44,7 @@ There are several new extended mazes that repeat in patterns, and eventually the
 
 Opcode Games, developer of new titles for the Colecovision system, has developed a homebrew cartridge that includes versions of the original Pac-Man, Ms. Pac-Man, and Pac-Man Plus, with the aim of making them as faithful to the original arcade versions as they can possibly be. Despite limitation on the display resolution permitted by a television set, these conversions are considered to be quite accurate and well made.
 
-![](http://s30.postimg.org/tn76g3wwh/300px_MPM_A7800.png)  
+![](http://s30.postimg.org/tn76g3wwh/300px_MPM_A7800.png)  ![](http://s16.postimg.org/jpwz2w2ad/120px_Pacman_Collection_CVIS_box.jpg)
 
 * **Commodore 64**
 
