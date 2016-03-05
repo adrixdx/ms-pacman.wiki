@@ -23,7 +23,7 @@ Developed by Atari in 1982. This conversion is considered a substantial improvem
 
 Developed by Atari in 1983. Unlike the Pac-Man conversion for the A5200, Inky is colored correctly (blue instead of green); but the mazes are still stretched out to fill the television screen.
 
-![](http://s8.postimg.org/bfa8sj6ad/atari_ms_pacman_5200.png)  ![](http://s18.postimg.org/dlagz8yx5/84px_MPM_5200_box.jpg)
+![](http://s8.postimg.org/bfa8sj6ad/atari_ms_pacman_5200.png)  ![](http://s29.postimg.org/at00p17mv/Ms_Pac_Man_5200_Box_Art.jpg)
 
 * **Atari 7800**
 
@@ -33,6 +33,8 @@ The Lynx version also has some other features. For the extended mazes, there is 
 There is a new intermission 4, called 'The bus stop', where Ms. Pac-Man picks up the four ghosts, and drives off.
 
 There are several new extended mazes that repeat in patterns, and eventually the ghosts stop blinking and you reach one final maze that continues forever, until you end your game.
+
+![](http://s8.postimg.org/p440ze6c5/120px_MPM_7800_box.jpg)
 
 * **Colecovision**
 
