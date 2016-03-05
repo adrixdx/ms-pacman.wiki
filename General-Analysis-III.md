@@ -11,7 +11,7 @@ Due to the game's monumental popularity, Namco kept Ms. Pac-Man going, adding he
 
 Developed by Atarisoft in 1983. As you can see in the screenshot shown left, Sue is colored as green instead of orange.
 
-![](http://s16.postimg.org/x9ii33yw5/MPM_Apple_II.png)
+![](http://s16.postimg.org/x9ii33yw5/MPM_Apple_II.png) ![](http://s18.postimg.org/ksivhjhp5/120px_MPM_AP2_box.jpg)
 
 * **Atari 2600**
 
