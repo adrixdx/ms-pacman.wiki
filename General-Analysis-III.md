@@ -23,6 +23,8 @@ Developed by Atari in 1982. This conversion is considered a substantial improvem
 
 Developed by Atari in 1983. Unlike the Pac-Man conversion for the A5200, Inky is colored correctly (blue instead of green); but the mazes are still stretched out to fill the television screen.
 
+![](http://s8.postimg.org/bfa8sj6ad/atari_ms_pacman_5200.png)
+
 * **Atari 7800**
 
 Developed by General Computer Corporation (the designers of the original ROM hack of Pac-Man, "Crazy Otto") in 1984.
