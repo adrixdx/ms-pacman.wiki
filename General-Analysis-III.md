@@ -23,7 +23,7 @@ Developed by Atari in 1982. This conversion is considered a substantial improvem
 
 Developed by Atari in 1983. Unlike the Pac-Man conversion for the A5200, Inky is colored correctly (blue instead of green); but the mazes are still stretched out to fill the television screen.
 
-![](http://s8.postimg.org/bfa8sj6ad/atari_ms_pacman_5200.png)
+![](http://s8.postimg.org/bfa8sj6ad/atari_ms_pacman_5200.png)  ![](http://s18.postimg.org/dlagz8yx5/84px_MPM_5200_box.jpg)
 
 * **Atari 7800**
 
