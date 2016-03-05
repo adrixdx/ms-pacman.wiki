@@ -39,6 +39,7 @@ Opcode Games, developer of new titles for the Colecovision system, has developed
 Developed by Atarisoft in 1984. Pinky is colored purple instead of pink. Later re-released by Thunder Mountain.
 
 * **Commodore VIC-20**
+
 Developed by Atarisoft in 1984. Unlike Pac-Man for the VIC-20, the mazes are much more faithful to the arcade version, despite the low resolution.
 
 * **Game Boy**
