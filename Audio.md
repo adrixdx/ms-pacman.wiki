@@ -20,7 +20,11 @@ http://www.hark.com/clips/fjhndfxjwt-death-of-ms-pac-man
 
 -Intermission Act 2 - The Chase: Song used in the sequence after the second level.
 
+https://www.youtube.com/watch?v=Ke3qji6bDkI
+
 -Intermission Act 3 - Junior:Song used in the sequence after the third level.
+
+https://www.youtube.com/watch?v=_m9ezvWeZCo
 
 
 Here it is a web where you can download all the sounds: http://www.soundboard.com/sb/Ms_Pacman_Sound
