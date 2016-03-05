@@ -4,6 +4,8 @@ Immediately after it's release, Ms. Pac-Man was an incredible success. Not only 
 
 After the runaway success of Ms. Pac-Man, Midway continued to churn out more unauthorized sequels, including Baby Pac-Man, Pac-Man Plus, and the video game pinball hybrid Jr. Pac-Man, none of which ever reached the popularity of their namesake.
 
+Ms. Pac-Man’s name comes from the original title Puck-Man and the term “paku paku,” a Japanese slang term or gesture for eating or gobbling.  However, in the 72 hours before production on the sequel began, Midway marketers changed her planned name of Pac-Woman—which would have kept the Pac-Man brand intact—to Ms. Pac-Man.
+
 ![](http://s23.postimg.org/qxjw701gb/jrpac_sideart_sticker.jpg)  ![](http://s24.postimg.org/cjcnc0sx1/2371237_genesis_mspacman.jpg)               ![](http://s23.postimg.org/ar1pu552z/baixa.jpg)![](http://s10.postimg.org/t76yaeol5/pacplus.png)
 
 
