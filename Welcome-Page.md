@@ -8,8 +8,8 @@
 
     ###NEMESIS STUDIOS
 
- -  Management: Alícia Díaz. User Github: 
- -  Art/Design: Irene Carvajal. User Github: IreneCarvajal.
+ -  Management: Alícia Díaz. Github user: aliciadr
+ -  Art/Design: Irene Carvajal. Github user: IreneCarvajal.
  -  Code:
  -  QA: 
 
