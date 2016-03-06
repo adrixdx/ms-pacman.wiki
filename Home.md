@@ -13,7 +13,8 @@ In this guide you can check all information about the game as its history , desi
  -  **Management:** Alícia Díaz. Github user: aliciadr
  -  **Art/Design:** Irene Carvajal. Github user: IreneCarvajal
  -  **Code:**Miquel Izquierdo. Github user: mizquierdo97
- -  **QA:** Adrian Higuero. Github user: 
+             Gerard            Github user: 
+ -  **QA:** Adrian Higuero. Github user: adrixdx
 
 
 
