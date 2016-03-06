@@ -78,8 +78,10 @@ There are many differences from the arcade version. The fruit counter continues 
 
 ![](http://s12.postimg.org/vswgv8eyl/MPM_NES_Namco.png)  ![](http://s13.postimg.org/8jeib3phv/120px_MPM_NES_Namco_box.jpg)
 
-* **Xbox Live Arcade**
+* **Xbox 360**
 
 ![](http://s27.postimg.org/si2emn99f/Ms_Pac_Man_Gameplay.jpg)  ![](http://s30.postimg.org/xq8hpwnoh/Ms_Pac_Man_Box_Art.jpg)
 
-* iOS
+* **iPhone/iPad/iPod Touch**
+
+![](http://s30.postimg.org/dgfroibxd/screen520x924_1.jpg) ![](http://s14.postimg.org/dvr6g0h69/screen520x924.jpg)
