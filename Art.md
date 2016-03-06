@@ -18,6 +18,8 @@ The sprites used in the game, are very simple because the characters have a very
 
 The game includes also 3 animations that are part of the Ms Pac-Man history.
 
+[Continue ->](Art II)
+
 
 
 
