@@ -36,3 +36,5 @@ The company accepted the game, but made some strategic changes to meet the marke
 
 The only problem was, Midway never bothered to get Namco's permission.
 
+[Continue ->](General Analysis II)
+
