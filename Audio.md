@@ -28,7 +28,7 @@ http://www.hark.com/clips/fjhndfxjwt-death-of-ms-pac-man
 
 * Eat fruit: Sound effect used when ms. pacman eat a fruit bonus.
 
-*Eat ghost: Sound effect used when ms pacman eats a ghost. 
+* Eat ghost: Sound effect used when ms pacman eats a ghost. 
 
 * Chomp: Sound effect typical of pacmans that sounds when they move around the map. 
 
