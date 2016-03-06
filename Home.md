@@ -4,7 +4,7 @@
 
    Ms. Pac-Man is an arcade game created by Midway and General Computer Corporation, and distributed by Namco in 1981. 
 
-In this guide you can check all information about Ms. Pac -Man as its history , design , art and more!
+In this guide you can check all information about the game as its history , design , art and more!
  
 * **Group Work:** 
 
