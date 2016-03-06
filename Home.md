@@ -6,7 +6,7 @@
 
    
  
-* **Group Work:** (The students involved (names and github accounts) and their responsibilities.)
+* **Group Work:** 
 
     ###NEMESIS STUDIOS
 
