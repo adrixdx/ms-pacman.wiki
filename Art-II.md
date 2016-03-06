@@ -3,3 +3,5 @@
 The similarities between this two games are many speccially in gameplay, even so, there are a few differences in the graphics that should be mentioned.
 
 * The first one that the player will notice is the change of the main character. In this game we have a female character. Now the character it isn't a flat shape, she have a tie, lipstick and yes.
+
+* The other important change are the mazes. In the original Pac-Man only exist one maze. The walls of this maze doesn't change their colour and they are empty, which means only the border of the walls is colored. In Ms. Pac-Man exist 4 different mazes which change their colour
