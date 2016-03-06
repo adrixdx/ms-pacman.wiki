@@ -14,7 +14,7 @@ In this guide you can check all information about the game as its history , desi
  -  **Art/Design:** Irene Carvajal. Github user: IreneCarvajal
  -  **Code:**Miquel Izquierdo. Github user: mizquierdo97
             
-             Gerard            Github user: 
+    Gerard            Github user: 
  -  **QA:** Adrian Higuero. Github user: adrixdx
 
 
