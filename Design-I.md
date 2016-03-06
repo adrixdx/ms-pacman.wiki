@@ -28,3 +28,5 @@ In the later game named Jr. Pac-Man this scene is shown as the introduction scen
 
 ![](http://s10.postimg.org/kql6hge7d/IIIb.png)
 ![](http://s11.postimg.org/vs0cudbpf/III.png)
+
+[Continue ->](Design II)
