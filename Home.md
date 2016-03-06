@@ -18,8 +18,8 @@
 
 
 * ­ **Index**
- - **1.**General Analysis I-II-III
- - **2.**Design I-II-III
- - **3.**Audio
- - **4.**UI
+ - **1.** General Analysis I-II-III
+ - **2.** Design I-II-III
+ - **3.** Audio
+ - **4.** UI
  - **5.** Art I-II
