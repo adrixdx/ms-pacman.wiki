@@ -85,3 +85,7 @@ There are many differences from the arcade version. The fruit counter continues 
 * **iOS: iPhone/iPad/iPod Touch**
 
 ![](http://s30.postimg.org/dgfroibxd/screen520x924_1.jpg) ![](http://s14.postimg.org/dvr6g0h69/screen520x924.jpg)
+
+* **Android**
+
+![](http://s14.postimg.org/7ipzc7t2p/2_ms_pac_man_by_namco.jpg) ![](http://s8.postimg.org/dks0b9045/3_ms_pac_man_by_namco.jpg)
