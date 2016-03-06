@@ -13,3 +13,4 @@ Ms. Pac-Man’s name comes from the original title Puck-Man and the term “paku
 
 While Pac-Man is classified as the highest-grossing American arcade game of all time, Ms. Pac-Man is a major title in her own right. The game was in 125,000 arcade cabinets, and by 1987  had earned $1.2 billion. Therefore, it’s the fourth highest selling arcade game of all time.
 
+[Continue ->](General Analysis III)
