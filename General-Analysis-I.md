@@ -9,6 +9,7 @@
 
 #Before Ms. Pac-man
 First, before talking about Ms Pac-Man we must know where and how it originated. 
+
 Since the beginning of the game mods, an extension that modifies an original game providing new possibilities, settings, characters, dialogues, objects, etc. has consistently been popular. In the decade of the 70, games included as well-known as Pong and Space Invaders who have had their respective unauthorized modifications. 
 
 As arcade games exploded in popularity there were lots of unscrupulous business practices going on. Some companies outright cloned existing games, selling them under similar titles to video arcades, while other companies modded them to create a new, or at least slightly different game. 
