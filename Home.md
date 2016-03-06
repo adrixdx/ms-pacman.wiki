@@ -16,7 +16,7 @@ In this guide you can check all information about the game as its history , desi
 
  -  **Code:**Miquel Izquierdo. Github user: mizquierdo97
             
-    Gerard            Github user: 
+    Gerard            Github user: Erardek
 
  -  **QA:** Adrian Higuero. Github user: adrixdx
 
