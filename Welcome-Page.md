@@ -2,9 +2,9 @@
 
  * Game title and a short description with a screenshot
  
-* Group Work: The students involved (names and github accounts) and their responsibilities.
+* Group Work: NEMESIS STUDIOS (The students involved (names and github accounts) and their responsibilities.)
  -  Management: Alícia Díaz. User Github: 
- -  Design/Art: Irene Carvajal. User Github: 
+ -  Art/Design: Irene Carvajal. User Github: IreneCarvajal.
  -  Code:
  -  QA: 
 
