@@ -2,7 +2,12 @@
 
  * Game title and a short description with a screenshot
  
-* The students involved (names and github accounts) and their responsibilities.
+* Group Work: The students involved (names and github accounts) and their responsibilities.
+ -  Management: Alícia Díaz. User Github: 
+ -  Design/Art: Irene Carvajal. User Github: 
+ -  Code:
+ -  QA: 
+
 
 * ­ And the index of sections.
 
