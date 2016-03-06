@@ -12,7 +12,7 @@
 
  -  Management: Alícia Díaz. Github user: aliciadr
  -  Art/Design: Irene Carvajal. Github user: IreneCarvajal.
- -  Code:
+ -  Code:Miquel Izquierdo. Github user: mizquierdo97
  -  QA: 
 
 
