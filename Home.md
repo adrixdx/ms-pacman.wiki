@@ -23,8 +23,8 @@ In this guide you can check all information about the game as its history , desi
 
 
 * ­ **Index**
- - **1.** [General Analysis I-II-III](General Analysis)
- - **2.** [Design I-II-III](Desing)
+ - **1.** [General Analysis I-II-III](General Analysis I)
+ - **2.** [Design I-II-III](Design I)
  - **3.** [Audio](Audio)
  - **4.** [UI](UI)
  - **5.** [Art I-II](Art)
