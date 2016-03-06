@@ -50,3 +50,5 @@ The section Ms. Pac-Man begins in is one of the most risky parts of the maze, th
 ##Rounds
 
 When the thirteenth round is cleared, the display of the mazes will alternate between the Orange Maze (3rd) and the Dark Blue Maze (4th), repeating the loop every four rounds. There is a small change to take into consideration, the mazes will change their colour to purple and pink respectively and the intermissions will stop after the seventeenth round is cleared.
+
+[Continue ->](Design III)
