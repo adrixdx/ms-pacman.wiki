@@ -77,3 +77,9 @@ Developed by Namco in 1993. This version's choices of colors for the mazes are n
 There are many differences from the arcade version. The fruit counter continues to show bananas for the levels past 6, unlike the arcade which just stops. This is the hardest version of the game (even on arcade mode).
 
 ![](http://s12.postimg.org/vswgv8eyl/MPM_NES_Namco.png)  ![](http://s13.postimg.org/8jeib3phv/120px_MPM_NES_Namco_box.jpg)
+
+* **Xbox Live Arcade**
+
+![](http://s27.postimg.org/si2emn99f/Ms_Pac_Man_Gameplay.jpg)  ![](http://s30.postimg.org/xq8hpwnoh/Ms_Pac_Man_Box_Art.jpg)
+
+* iOS
