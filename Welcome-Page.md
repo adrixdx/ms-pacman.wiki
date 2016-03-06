@@ -16,6 +16,6 @@
  -  QA: 
 
 
-* ­ Index of sections:
+* ­ **Index**
 
 Link de descarga: http://coolrom.com/roms/mame/9849/Ms._Pac-Man.php#
