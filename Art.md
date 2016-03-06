@@ -13,6 +13,7 @@ Colours used in the map are vivid and very saturated, tipically used in the arca
 ![Mazes](https://i.gyazo.com/73d90d7f8b91b9dded6e17b6ede33427.png)
 
 The sprites used in the game, are very simple because the characters have a very basic animations. This is why the main character just have 3 sprites for the move and the enemies have 2 sprites. This sprites are rotated depending to where they are moving (in the case of ghosts just the eyes are rotated). Also they are 2 more sprites for scared ghosts, 2 for dead ghosts and 7 for bonuses.
+
 ![sprites](https://s-media-cache-ak0.pinimg.com/originals/a2/50/57/a25057c70dadeafd4e65d33bbbbf5c3e.gif)
 
 The game includes also 3 animations that are part of the Ms Pac-Man history.
